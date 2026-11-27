@@ -7,3 +7,8 @@ h2 {text-align: center;color: rgb(65, 117, 151); margin-left: 20px;}
 .sottotitolo {text-align: center;font-size: large;color: rgb(0, 0, 0);margin-bottom: 10px;}
 .scheda2 {width: 70%;margin: 10px;padding: 15px;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius: 10px;}
 .table {margin: 10px;width: 100%;border-collapse: collapse;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius: 10px;}
+label {display: block;margin-top: 14px; font-weight: bold;}
+input, select, textarea {width: 80%;padding: 8px;border: 1px solid #8a8577; border-radius: 6px;font-size: 15px;}
+input:focus, select:focus, textarea:focus {border-color: #0b6e4f;outline: none;}
+input:user-invalid {border-color: #b7402f}
+button {margin-top: 18px;padding: 10px 20px;background-color: #045caf;color: white;border: none;border-radius: 6px;}
