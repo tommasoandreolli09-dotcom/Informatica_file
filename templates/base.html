@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>INDEX</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <div class="titolo" >
+            <h1>DOLOMITI A CANESTRO</h1>
+        </div>
+    
+    <div>
+        <h2>Menu principale</h2>
+    </div>
+
+    <div class="riga">
+
+        <div class="scheda">
+            <div class="sottotitolo"><strong> U19 Gold</strong></div>
+            <p class="sottotitolo">Clicca qui sotto per visualizzare il campionato U19 Gold</p>
+            <a class="sottotitolo" href="{{ url_for('U19Gold') }}">Vai a risultati</a>
+        </div>  
+
+        <div class="scheda">
+            <div class="sottotitolo"><strong> U19 Silver</strong> </div>
+            <p class="sottotitolo">Clicca qui sotto per visualizzare il campionato U19 Silver</p>
+            <a class="sottotitolo" href="{{ url_for('U19Silver') }}">Vai a risultati</a>
+        </div>  
+
+        <div class="scheda">
+            <div class="sottotitolo"><strong> U17 Gold</strong> </div>
+            <p class="sottotitolo">Clicca qui sotto per visualizzare il campionato U17 Gold</p>
+            <a class="sottotitolo" href="{{ url_for('U17Gold') }}">Vai a risultati</a>
+        </div>  
+
+        <div class="scheda">
+            <div class="sottotitolo"><strong> U17 Silver</strong> </div>
+            <p class="sottotitolo">Clicca qui sotto per visualizzare il campionato U17 Silver</p>
+            <a class="sottotitolo" href="{{ url_for('U17Silver') }}">Vai a risultati</a>
+        </div>   
+
+    </div>
+
+    <div>
+        {% block contenuto %}{% endblock %}
+    </div>
+    </body>
+</html>
+

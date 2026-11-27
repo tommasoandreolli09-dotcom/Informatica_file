@@ -1,10 +1,5 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title> U17 Gold</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body> 
+{% extends "base.html" %}
+{% block contenuto %}
   <div class="riga">
 
     <div class="scheda2">
@@ -16,7 +11,7 @@
     </blockquote>
     </div>
 
-    <div class="scheda">
+    <div class="LAST_GAME">
     <h2>ULTIMA PARTITA:</h2>
     <table border="1" text-align: center; width="400">
     <tr><th>Nome</th><th>Squadra1</th><th>Squadra2</th></tr>
@@ -56,5 +51,4 @@
         <br><button type="submit">Invia</button>
       </form>
     </div>
-</body>
-</html>
+{% endblock %}
