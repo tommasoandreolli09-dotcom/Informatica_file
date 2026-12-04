@@ -1,4 +1,4 @@
-body {background-color:  rgb(175, 219, 239);}
+
 h1 {color: rgb(57, 101, 129); margin-left: 20px;text-align: center;font-size: xx-large;}
 h2 {text-align: center;color: rgb(65, 117, 151); margin-left: 20px;}
 .titolo{text-align: center;font-size: xx-large;color: rgb(40, 52, 83);padding: 30px; background-color: rgb(253, 253, 254);}
@@ -6,12 +6,12 @@ h2 {text-align: center;color: rgb(65, 117, 151); margin-left: 20px;}
 .riga {display: flex;justify-content: space-between;}
 .sottotitolo {text-align: center;font-size: large;color: rgb(255, 255, 255);margin-bottom: 10px;}
 .scheda2 {width: 70%;margin: 10px;padding: 15px;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius: 10px;}
-.table {margin: 10px;width: 100%;border-collapse: collapse;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius: 10px;}
+.table {margin: 10px;width: 100%;padding: 15px;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius: 10px;}
 label {display: block;margin-top: 14px; font-weight: bold;}
 input, select, textarea {width: 80%;padding: 8px;border: 1px solid #8a8577; border-radius: 6px;font-size: 15px;}
 input:focus, select:focus, textarea:focus {border-color: #0b6e4f;outline: none;}
 input:user-invalid {border-color: #b7402f}
 button {margin-top: 18px;padding: 10px 20px;background-color: #045caf;color: white;border: none;border-radius: 6px;}
-.LAST_GAME {text-align: center;width: 30%;margin: 10px;padding: 15px;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius: 10px;}
-.divisore {display: flex;justify-content: space-between;width: 100%;height: 3px;background-color: #ffffff;margin: 10px 0;}
-body {margin: 0; background-image: url("sfondo.jpg"); background-size: cover; background-position: center-down; background-repeat: no-repeat;}
+.LAST_GAME {text-align: center;width: 30%;margin: 10px;padding: 15px;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius： 10px;}
+.divisore {display: flex;justify-content： space-between;width： 100%;height： 3px;background-color： #ffffff;margin： 10px 0;}
+body {margin： 0; background-image： url("sfondo.jpg"); background-size： cover; background-position： center-down; background-repeat： no-repeat;}
