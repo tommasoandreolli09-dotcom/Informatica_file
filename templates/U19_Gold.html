@@ -19,8 +19,13 @@
     </div> 
   </div>
   <div class="riga">
-    <div class="scheda2">
-      <h2 color="white"> CLASSIFICA</h2> <a href="{{ url_for('U19GoldGiocatori') }}">Visualizza classifica giocatori</a>
+    <div class="scheda2"> 
+      <h2 color="white"> CLASSIFICA</h2> 
+      <div class="riga">
+        <a class="scheda scheda-link" href="{{ url_for('U19GoldGiocatori') }}">Visualizza classifica giocatori</a>
+        <a class="scheda scheda-link" href="{{ url_for('U19Gold') }}">Visualizza classifica squadre</a> 
+      </div>
+      {% block U19 %} 
       <table class="table" border="1" text-align: center; width="400">
         <tr><th>Nome</th><th>PG</th><th>V</th><th>S</th><th>P</TH></tr>
         <tr><td><strong>JBR ROVERETO</strong></td><td></td><td></td><td></td><td></td></tr>
@@ -51,4 +56,5 @@
       </form>
     </div>
 </div>
+{% endblock %}
 {% endblock %}

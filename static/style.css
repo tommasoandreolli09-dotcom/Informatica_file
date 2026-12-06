@@ -3,6 +3,7 @@ h1 {color: rgb(57, 101, 129); margin-left: 20px;text-align: center;font-size: xx
 h2 {text-align: center;color: rgb(65, 117, 151); margin-left: 20px;}
 .titolo{text-align: center;font-size: xx-large;color: rgb(40, 52, 83);padding: 30px; background-color: rgb(253, 253, 254);}
 .scheda {text-align: center;width: 30%;margin: 10px;padding: 15px;background-color: #6581a1;border: 1px solid #d8d1c2;border-radius: 10px;border-color: #6581a1;}
+.scheda-link {display: flex;flex: 1;align-items: center;justify-content: center;width: auto;margin: 0 5px;padding: 15px;box-sizing: border-box;color: white;text-decoration: none;}
 .riga {display: flex;justify-content: space-between;}
 .sottotitolo {text-align: center;font-size: large;color: rgb(255, 255, 255);margin-bottom: 10px;}
 .scheda2 {width: 70%;margin: 10px;padding: 15px;background-color: #ffffff;border: 1px solid #d8d1c2;border-radius: 10px;}

@@ -21,5 +21,9 @@ def U17Gold():
 def U17Silver():
     return render_template("U17_Silver.html")
 
+@app.route("/U19GoldGiocatori")
+def U19GoldGiocatori():
+    return render_template("U19_Gold_Giocatori.html")
+
 if __name__ == '__main__':
     app.run( debug=True)
