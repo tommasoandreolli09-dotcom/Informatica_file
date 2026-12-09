@@ -2,11 +2,9 @@
 {% block U19 %}
       <table class="table" border="1" text-align: center; width="400">
         <tr><th>Nome</th><th>PUNTI</th><th>P.M</th></tr>
-        <tr><td><strong>GIOCATORE 1</strong></td><td></td><td></td></tr>
-        <tr><td><strong>GIOCATORE 2</strong></td><td></td><td></td></tr>
-        <tr><td><strong>GIOCATORE 3</strong></td><td></td><td></td></tr>
-        <tr><td><strong>GIOCATORE 4</strong></td><td></td><td></td></tr>
-        <tr><td><strong>GIOCATORE 5</strong></td><td></td><td></td></tr>
+        {% for K in giocatori %}
+        <tr><td><strong>{{ K }}</strong></td><td></td><td></td></tr>
+        {% endfor %}
         </table>
     </div>
     <div class="scheda2">
@@ -14,7 +12,9 @@
       <form action="/contatti" method="get">
           <label for="motivo">GIOCATORE</label>
           <select id="motivo" name="motivo">
-            <option>GIOCATORE</option>
+            {%for k in giocatori%}
+            <option>{{k}}</option>
+            {%endfor%}
           </select>
           <label for="motivo">PUNTI</label>
             <input type="number" id="motivo" name="motivo">

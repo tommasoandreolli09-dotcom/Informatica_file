@@ -23,15 +23,9 @@
       <h2 color="white"> CLASSIFICA</h2>
       <table class="table" border="1" text-align: center; width="400">
         <tr><th>Nome</th><th>PG</th><th>V</th><th>S</th><th>P</TH></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
-        <tr><td>x</td><td></td><td></td><td></td><td></td></tr>
+          {% for K in squadre_U19Silver %}
+        <tr><td><strong>{{ K }}</strong></td><td></td><td></td><td></td><td></td></tr>
+        {% endfor %}
         </table>
     </div>
     <div class="scheda2">
@@ -39,11 +33,15 @@
       <form action="/contatti" method="get">
           <label for="motivo">SQUADRA DI CASA</label>
           <select id="motivo" name="motivo">
-            <option>SQUADRA</option>
+            {%for k in squadre_U19Silver%}
+            <option>{{ k }}</option>
+            {% endfor %}
           </select>
           <label for="motivo">SQUADRA IN TRASFERTA</label>
           <select id="motivo" name="motivo">
-            <option>SQUADRA</option>
+            {%for k in squadre_U19Silver%}
+            <option>{{ k }}</option>
+            {% endfor %}
           </select>
           <label for="email">RISULTATO</label>
           <input type="email" id="email" name="email" required>

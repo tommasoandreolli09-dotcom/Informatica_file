@@ -7,7 +7,6 @@
 
     <div class="scheda2">
     <h1 class="titolo"> Benvenuto nel campionato U19 Gold</h1>
-    <h2 class="sottotitolo"> Segui e immergiti nei risultati delle partite in tempo reale.</h2>
     </div>
 
     <div class="LAST_GAME">
@@ -28,15 +27,9 @@
       {% block U19 %} 
       <table class="table" border="1" text-align: center; width="400">
         <tr><th>Nome</th><th>PG</th><th>V</th><th>S</th><th>P</TH></tr>
-        <tr><td><strong>JBR ROVERETO</strong></td><td></td><td></td><td></td><td></td></tr>
-        <tr><td><strong>TRENTINO ROPE LAGORAI BASKET</strong></td><td></td><td></td><td></td><td></td></tr>
-        <tr><td><strong>VIRTUS ALTOGARDA</strong></td><td></td><td></td><td></td><td></td></tr>
-        <tr><td><strong>NIGHT OWLS TRENTO</strong></td><td></td><td></td><td></td><td></td></tr>
-        <tr><td><strong>ARTECH EUROPA BOLZANO</strong></td><td></td><td></td><td></td><td></td></tr>
-        <tr><td><strong>PIANI BOLZANO</strong></td><td></td><td></td><td></td><td></td ></tr >
-        <tr><td><strong>BC GARDOLO </strong > </td ><td ></td ><td ></td ><td ></td ><td ></td ></tr >
-        <tr><td><strong>US BRUNICO</strong></td><td></td><td></td><td></td><td></td></tr>
-        <tr><td><strong>CHARLY MERANO</strong></td><td></td><td></td><td></td><td></td></tr>
+          {% for K in squadre_U19Gold %}
+        <tr><td><strong>{{ K }}</strong></td><td></td><td></td><td></td><td></td></tr>
+        {% endfor %}
         </table>
     </div>
     <div class="scheda2">
@@ -44,17 +37,21 @@
       <form action="/contatti" method="get">
           <label for="motivo">SQUADRA DI CASA</label>
           <select id="motivo" name="motivo">
-            <option>SQUADRA</option>
+            {%for k in squadre_U19Gold%}
+            <option>{{k}}</option>
+            {%endfor%}
           </select>
           <label for="motivo">SQUADRA IN TRASFERTA</label>
           <select id="motivo" name="motivo">
-            <option>SQUADRA</option>
+            {%for k in squadre_U19Gold%}
+            <option>{{k}}</option>
+            {%endfor%}
           </select>
           <label for="email">RISULTATO</label>
           <input type="email" id="email" name="email" required>
         <br><button type="submit">Invia</button>
       </form>
     </div>
-</div>
-{% endblock %}
+    {% endblock %}
+  </div>
 {% endblock %}
