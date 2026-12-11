@@ -34,21 +34,21 @@
     </div>
     <div class="scheda2">
       <h3>Inserisci risultato</h3>
-      <form action="/contatti" method="get">
+      <form action="{{ url_for('U19Gold') }}" method="post">
           <label for="motivo">SQUADRA DI CASA</label>
           <select id="motivo" name="motivo">
             {%for k in squadre_U19Gold%}
             <option>{{k}}</option>
             {%endfor%}
           </select>
-          <label for="motivo">SQUADRA IN TRASFERTA</label>
-          <select id="motivo" name="motivo">
+          <label for="motivo_trasferta">SQUADRA IN TRASFERTA</label>
+          <select id="motivo_trasferta" name="motivo_trasferta">
             {%for k in squadre_U19Gold%}
             <option>{{k}}</option>
             {%endfor%}
           </select>
-          <label for="email">RISULTATO</label>
-          <input type="email" id="email" name="email" required>
+          <label for="squadra">RISULTATO</label>
+          <input type="text" id="risultato" name="squadra">
         <br><button type="submit">Invia</button>
       </form>
     </div>
